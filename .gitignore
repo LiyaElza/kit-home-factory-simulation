@@ -1,0 +1,5 @@
+data/seed*/
+output/
+*.txt
+.DS_Store
+Manifest.toml
